@@ -1,0 +1,34 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>Iniciar sesión</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+
+  <ion-item>
+    <ion-label position="floating">Correo</ion-label>
+    <ion-input type="email" [(ngModel)]="email"></ion-input>
+  </ion-item>
+
+  <ion-item>
+    <ion-label position="floating">Contraseña</ion-label>
+    <ion-input type="password" [(ngModel)]="password"></ion-input>
+  </ion-item>
+
+  <!-- Botón para iniciar sesión -->
+  <ion-button expand="block" (click)="onLogin()" [disabled]="loading">
+    {{ loading ? 'Ingresando...' : 'Entrar' }}
+  </ion-button>
+
+  <!-- Separador visual -->
+  <div style="text-align: center; margin: 1em 0; color: gray;">
+    — o —
+  </div>
+
+  <!-- Botón para registrarse -->
+  <ion-button expand="block" color="secondary" (click)="onRegister()" [disabled]="loading">
+    {{ loading ? 'Registrando...' : 'Crear cuenta' }}
+  </ion-button>
+
+</ion-content>
